@@ -488,7 +488,7 @@ rail.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();
 /* ===== animação ===== */
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const conn=navigator.connection||{};
-const lite=reduce||conn.saveData||/2g/.test(conn.effectiveType||'')||((navigator.hardwareConcurrency||8)<=4&&innerWidth<820);
+const lite=reduce||conn.saveData||/2g/.test(conn.effectiveType||'')||(navigator.hardwareConcurrency||8)<=2;
 const mobile=innerWidth<1000;
 
 /* sequências de frames */
